@@ -1,0 +1,2 @@
+# Secure-and-Programmable-Media-Transfer-Framework-SPMTF-Data-Fusion-for-NFT-Based-Video-Streaming
+Secure and Programmable Media Transfer Framework (SPMTF) as a secure information-fusion framework for NFT-based video streaming, entitled SPMTF-DF, Secure Multi-Source Data Fusion for NFT-Based Video Streaming: A Programmable Information-Fusion Framework for Detecting, Validating, and Monetizing Valuable Video Moments
